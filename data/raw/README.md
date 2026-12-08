@@ -1,1 +1,1 @@
-This folder contains the synthetic raw CSV datasets used for the Carrier Performance & Transportation Cost Optimization project. The four synthetic CSV datasets required to reproduce this analysis are included in the data/raw/ directory of this repository.
+This folder contains the synthetic raw CSV datasets used for the Carrier Performance & Transportation Cost Optimization project. 
