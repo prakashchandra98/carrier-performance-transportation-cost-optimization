@@ -288,7 +288,16 @@ carrier-performance-transportation-cost-optimization/
 2. Review the Carrier Performance Overview page.
 3. Explore the Optimization Impact page.
 4. Use the date slicer to analyse different reporting periods.
+   
+## Power BI Dashboard Preview
 
+### 1. Carrier Performance Overview
+
+![Carrier Performance Overview](screenshots/carrier_performance_overview.png)
+
+### 2. Optimization Impact
+
+![Optimization Impact](screenshots/optimization_impact.png)
 ## Author
 
 Supply Chain & Transportation Analytics Portfolio Project
