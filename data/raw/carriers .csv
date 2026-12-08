@@ -1,0 +1,7 @@
+carrier_id,carrier_name,carrier_type,base_cost_factor,reliability_profile
+C01,SwiftLine Logistics,National,1.1,0.91
+C02,ReliableRoad Transport,National,1.0,0.96
+C03,BudgetFreight India,Regional,0.85,0.84
+C04,PrimeMove Carriers,National,1.2,0.89
+C05,NorthStar Logistics,Regional,0.95,0.94
+C06,ExpressWay Transport,National,1.15,0.92
