@@ -35,9 +35,7 @@ The key business challenges addressed in this project are:
 
 ## Dataset Description
 
-The project uses a synthetic transportation dataset containing 20,000 shipment records for the year 2025.
-
-The dataset consists of four main tables The four synthetic CSV datasets required to reproduce this analysis are included in the data/raw/ directory of this repository.
+The dataset consists of four main tables. The four synthetic CSV datasets required to reproduce this analysis are included in the `data/raw/` directory of this repository.
 
 | Dataset | Description |
 |---|---|
