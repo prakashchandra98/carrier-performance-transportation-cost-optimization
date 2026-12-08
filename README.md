@@ -249,19 +249,25 @@ The project highlights how data-driven carrier allocation and automated performa
 ```text
 carrier-performance-transportation-cost-optimization/
 │
-├── README.md
-├── python_carrier_analysis.ipynb
-├── carrier_performance_analysis.sql
-├── carrier_performance_analysis.pbix
+├── data/
+│   └── raw/
+│       ├── carrier_lane_eligibility.csv
+│       ├── carriers.csv
+│       ├── lanes.csv
+│       └── shipments.csv
 │
+├── screenshots/
+│   ├── carrier_performance_overview.png
+│   └── optimization_impact.png
+│
+├── README.md
 ├── carrier_analysis_automation.py
 ├── carrier_analysis_configurable.py
-├── run_carrier_automation.py
+├── carrier_performance_analysis.pbix
+├── carrier_performance_analysis.sql
 ├── monthly_carrier_automation.py
-│
-├── carrier_otd_comparison.png
-├── monthly_otd_trend.png
-└── optimization_otd_impact.png
+├── python_carrier_analysis.ipynb
+└── run_carrier_automation.py
 ```
 
 ## How to Run the Project
